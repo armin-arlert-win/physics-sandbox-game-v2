@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gravity Forge — Physics Sandbox</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark">⚒</span>
+    <div>
+      <h1>Gravity Forge</h1>
+      <p class="tagline">A physics sandbox — build it, break it, launch it.</p>
+    </div>
+  </div>
+  <div class="top-actions">
+    <button id="pause-btn" class="action-btn">⏸ Pause</button>
+    <button id="reset-btn" class="action-btn">↺ Reset</button>
+    <button id="clear-btn" class="action-btn">✕ Clear</button>
+  </div>
+</header>
+
+<nav id="toolbar" class="toolbar" aria-label="Build tools"></nav>
+
+<main class="layout">
+  <section class="stage">
+    <canvas id="game-canvas" width="1024" height="768"></canvas>
+    <div id="message" class="message">Pick a tool (1–9), click to build.</div>
+    <div id="stats" class="stats"></div>
+  </section>
+  <aside class="sidebar">
+    <h2>⚑ Challenges</h2>
+    <div id="challenges"></div>
+    <div class="howto">
+      <h2>How to play</h2>
+      <ul>
+        <li><b>1–9</b> pick a tool, <b>click</b> the forge to use it.</li>
+        <li><b>Drag</b> with Rope or Spring between two bodies (or a sky hook).</li>
+        <li><b>Q / E</b> rotate the plank before placing it.</li>
+        <li><b>Space</b> pause · <b>R</b> reset · <b>C</b> clear.</li>
+        <li>Iron balls, wheels and steel blocks feel magnets. Wood does not.</li>
+        <li>Blast the tower, spring a ball into the golden ring, bridge the gap.</li>
+      </ul>
+    </div>
+  </aside>
+</main>
+
+<footer class="foot">
+  Gravity Forge — an original physics sandbox. Hand-written engine: gravity, collisions, friction, ropes, springs, magnets.
+</footer>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
